@@ -1,0 +1,22 @@
+# Clojure / build
+target/
+classes/
+out/
+.cpcache/
+
+# REPL
+.nrepl-port
+
+# LSP / tooling
+.lsp/
+.calva/
+.clj-kondo/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

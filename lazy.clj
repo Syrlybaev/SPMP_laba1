@@ -4,10 +4,7 @@
       (zero? (mod x 7))))
 
 (def lazy-multiples
-  (filter multiple? (iterate inc 1))) ; бесконечная ленивая последовательность
+  (filter multiple? (iterate inc 1)))
 
-(let [n (Long/parseLong (read-line))]
-  (println "Первые 10 элементов последовательности:")
-  (println (take 10 lazy-multiples))
-  (println (str "Элементы, не превышающие " n ":"))
-  (println (take-while #(<= % n) lazy-multiples)))
+(defn lazy-up-to [n]
+  (take-while #(<= % n) lazy-multiples))

@@ -3,7 +3,7 @@
       (zero? (mod x 5))
       (zero? (mod x 7))))
 
-(defn eager-multiples-up-to [n]
+(defn eager-up-to [n]
   (loop [i 1
          acc []]
     (if (> i n)
@@ -12,6 +12,3 @@
              (if (multiple? i)
                (conj acc i)
                acc)))))
-
-(let [n (Long/parseLong (read-line))]
-  (println (eager-multiples-up-to n)))
